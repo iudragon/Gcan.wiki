@@ -10,3 +10,8 @@
 `1. We cannot directly set the background. We need to create a seperate theme for SplashActivity.java`
 `2. Create a style named 'SplashTheme' and in it and an item called 'windowBackground`
 `3. Now go to Manifest.xml and set the theme for SplashActivity.java`
+
+- Timer for SplashScreen <br/>
+`In SplashActivity.java, in onCreate() method : 'SystemClock.sleep()`
+
+> dfd
